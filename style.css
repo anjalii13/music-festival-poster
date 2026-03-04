@@ -1,0 +1,120 @@
+* {
+    /* background-color: rgb(2, 2, 41); */
+
+}
+
+body {
+    width: 100vw;
+    height: auto;
+    background-color: rgb(2, 2, 41);
+    box-sizing: border-box;
+}
+
+.header {
+    height: 90px;
+}
+
+.header h1 {
+    background-color: rgb(255, 0, 89);
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    font-weight: bolder;
+    font-size: 50px;
+    text-align: center;
+}
+
+.musiclines {
+    display: flex;
+
+    justify-content: center;
+    gap: 6px;
+    height: 40px;
+}
+
+.bar {
+    width: 8px;
+    height: 100%;
+    background: #08a71a;
+    transform-origin: bottom;
+    animation: bounce 1s infinite ease-in-out;
+
+}
+.bar:nth-child(1) { animation-delay: 0s; }
+  .bar:nth-child(2) { animation-delay: 0.1s; }
+  .bar:nth-child(3) { animation-delay: 0.2s; }
+  .bar:nth-child(4) { animation-delay: 0.3s; }
+  .bar:nth-child(5) { animation-delay: 0.4s; }
+
+   @keyframes bounce {
+    0%, 100% { height: 20%; }
+    50% { height: 100%; }
+  }
+.container-fluid {
+    height: 200px;
+
+}
+
+.container-fluid button {
+    width: 200px;
+    height: 50px;
+    border-radius: 0;
+    padding: 6px;
+}
+
+.cards {
+    height: 220px;
+    display: flex;
+    gap: 50px;
+    padding-left: 12rem;
+
+}
+
+.card1 {
+    height: 200px;
+    width: 250px;
+    border: 2px solid white;
+    border-radius: 40px;
+    background-color: rgb(2, 2, 41);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+
+
+
+}
+
+.card1 button {
+    width: 100px;
+    cursor: pointer;
+
+    margin-top: 10px;
+}
+
+.card1 button :hover {
+    box-shadow: 0 0 25px 8px #ff0000;
+    /* transition: box-shadow 0.3s ease; */
+}
+.accordion-body{
+    background-color: white;
+    
+}
+footer{
+     background-color: rgb(2, 2, 41);
+/* justify-content: center; */
+
+     /* display: flex; */
+}
+footer h2{
+    color: white;
+    text-align: center;
+}
+.link{
+display: flex;
+
+justify-content: center;
+text-decoration: none;
+  font-size: 30px;
+}
